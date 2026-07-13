@@ -1,0 +1,20 @@
+# Compiled class files
+out/
+build/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data files (runtime-generated)
+data/*.dat
